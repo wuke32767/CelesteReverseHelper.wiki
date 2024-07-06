@@ -25,3 +25,7 @@ Can be redirected by Portal(or entities that could change player's speed) and Ju
 When it arcs back, it will move in the opposite direction as the player activated it.
 
 Can conserve speed. both initial speed and obtained speed during moving.
+
+# Corner Boost Area
+
+Area for ~~climbjump~~cornerboost. When you are in this area, you can ~~climbjump~~cornerboost, as if there's a wall for cb.
