@@ -6,6 +6,10 @@ It is still not completed, now only eneities inside it at the start of room can 
 
 Notice that it do nothing to entities that not holdable.
 
+# Specific Berry Collect Trigger
+
+Collect berry by type.
+
 # Holdable Refill
 
 A holdable refill. Designed for GUltras.
