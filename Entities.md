@@ -20,12 +20,75 @@ Notice that it will be narrow when holding it, because when it touches wall, It 
 
 A modified version of Purple Booster (from [Vortex Helper](https://github.com/CommunalHelper/VortexHelper)).
 
-Can be redirected by Portal(or entities that could change player's speed) and Jump Through(This should be a bug, but I don't want to fix. So now it is a feature.).
+Designed for redirect.
 
-When it arcs back, it will move in the opposite direction as the player activated it.
+in old concept, it 
 
-Can conserve speed. both initial speed and obtained speed during moving.
+> Can be redirected by Portal(or entities that could change player's speed) and Jump Through(This should be a bug, but I don't want to fix. So now it is a feature.).
+
+in new concept, it can conserve speed. both length (value) and direction. both initial speed and obtained speed during moving.
+
+(configurable) When it arcs back, it will move in the opposite direction as the player activated it.
+
+# Square Spinner
+
+A square spinner. Not as wide as vanilla one. useless.
 
 # Corner Boost Area
 
 Area for ~~climbjump~~cornerboost. When you are in this area, you can ~~climbjump~~cornerboost, as if there's a wall for cb.
+
+# Dream Toggle
+
+A toggle to enable/disable dream block and dream dash.
+
+trigger version exists. called Dream Dash Inventory Trigger.
+
+# Tileset Dream Block
+
+Dream block, but with different appearance. useless.
+
+Activate cutscene does not exists.
+
+# Dream Block Configurer
+
+Configure the dream block it contains.
+
+Currently can control "Priority" and "Enable".
+
+## High Priority
+
+You can dash into a dream block that blocked by a wall.
+
+## Enable
+You can only control dream dash of whole level in vanilla.
+
+This one allows you to "Reverse" some Dream Block, they would be enabled when others is disabled.
+
+Can be Enable, Disable and Reverse.
+
+## Notice
+
+"Enable" is not fully tested. Tested entities:
+
+### works properly:
+
+  -All from [Dream Block Collection](https://gamebanana.com/mods/492359)
+
+  -Some entities can't be controlled by Dream Toggle or other controller with the same functionality, so they can't be controlled by Reversed Dream Block Container. This is not a bug.
+
+### visually incorrect: 
+
+  -(Same thing happens to Dream Toggle and other controller, so it is not a bug.)
+
+  -Cassette Dream Block (Brokemia Helper)
+
+  -Bounce Dream Block (Bounce Helper)
+
+### They completely incorrect:
+
+  -Dream Spinner (Isa Grab Bag). might not be supported forever. :sobeline:
+
+Might not work with other controllers that have the same functionality as Dream Toggle.
+
+Special: Dream Tunnel Entry [Communal Helper] that attached to a Dream Block, ANY BUGS about that will be ignored.
