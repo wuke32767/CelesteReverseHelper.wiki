@@ -85,10 +85,38 @@ Can be Enable, Disable and Reverse.
 
   -Bounce Dream Block (Bounce Helper)
 
-### They completely incorrect:
+### completely incorrect:
 
   -Dream Spinner (Isa Grab Bag). might not be supported forever. :sobeline:
 
 Might not work with other controllers that have the same functionality as Dream Toggle.
 
 Special: Dream Tunnel Entry [Communal Helper] that attached to a Dream Block, ANY BUGS about that will be ignored.
+
+# Custom Invisible Barrier
+
+A barrier that would only block (or not block) specific type of entity.
+
+Notice:
+
+Bad in performance.
+
+might not work with some entities.
+
+# Dash Forward JumpThru
+
+A modified version of Attached JumpThru. When dashed into, "the dash" will be forwarded to the entities the jumpthru attached to, as if madeline dash into that entity directly. (Sounds like madeline or the entity was moved so madeline could dash into the entity, but that is not true. Nothing was moved to make them collide. That entity was triggered by...The Force.)
+ 
+# Zipline Zipmover
+
+A modified version of ZipLine(from [IsaGrabBag](https://github.com/CommunalHelper/IsaGrabBag)). (A modified version of Zipmover, more precisely. (before i add conserve speed.))
+
+# Safer Fire Ice Barrier
+
+A safer version of Fire/Ice Block. It doesn't kill madeline if it's the first frame madeline touches the block, so you could neutral jump/"neutral stop"/grab jump more easily.
+
+# Enable Trigger
+
+Enable another trigger. Similar to flag system.
+
+Designed to replace flags only used in one room.
