@@ -13,7 +13,7 @@ Collect berry by type.
 
 # Holdable Refill
 
-A holdable refill. Designed for GUltras.
+A holdable refill. Holdable container + Refill is a little janky, so it's here.
 
 Notice that it will be narrow when holding it, because when it touches wall, It will be squeezed to the bottom of wall, sometimes cause strange things.
 
