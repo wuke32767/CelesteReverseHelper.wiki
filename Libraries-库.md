@@ -1,5 +1,7 @@
 [中文由此开始](#类型系统)
 
+click this↑ for Chinese. English part is not so long tho.
+
 # Type System
 
 some entities requires types as parameter.
