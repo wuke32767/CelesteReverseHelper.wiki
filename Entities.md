@@ -27,7 +27,7 @@ in old concept, it
 
 > Can be redirected by Portal(or entities that could change player's speed) and Jump Through(This should be a bug, but I don't want to fix. So now it is a feature.).
 
-in new concept, it can conserve speed. both length (value) and direction. both initial speed and obtained speed during moving.
+in new concept, it can conserve speed. both length (abs value) and direction. both initial speed and obtained speed during moving.
 
 (configurable) When it arcs back, it will move in the opposite direction as the player activated it.
 
