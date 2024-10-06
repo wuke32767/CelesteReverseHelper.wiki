@@ -14,4 +14,6 @@ If you encountered any undocumented behavior (especially incorrect in most cases
 
 如果你遇到任何未记录的行为（尤其是在大多数情况下不正确的行为），不要依赖它们。否则我可能会在不知情的情况下修复它们。请先告诉我，特别是你希望它留下来。
 
+好吧，似乎不太可能。至少一定会有旧版的选项。
+
 
