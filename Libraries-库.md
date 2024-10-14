@@ -16,4 +16,4 @@ if you installed celeste tas, press "`" , and left click the entity, their types
 
 可以是实体id，类型名称，类型全名。（原版实体不支持实体id，不过实体id首字母大写就是类型名称。）
 
-安装了celeste tas的可以在游戏内按“`”按钮，再用鼠标点击想看的实体，他们的实体id和类型全名都会显示。
+安装了celeste tas的可以在游戏内按 ` ，再用鼠标点击想看的实体，他们的实体id和类型全名都会显示。
