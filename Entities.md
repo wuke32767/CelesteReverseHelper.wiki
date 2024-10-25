@@ -104,6 +104,12 @@ Bad in performance.
 
 might not work with some entities.
 
+# Custom Invisible Barrier Fix Controller
+
+Custom Invisible Barrier can't work with some entities, but if you want it, i will add options for it in this controller.
+
+Some vanilla entity also can't work, they will also show up in the controller.
+
 # Dash Forward JumpThru
 
 A modified version of Attached JumpThru. When dashed into, "the dash" will be forwarded to the entities the jumpthru attached to, as if madeline dash into that entity directly. (Sounds like madeline or the entity was moved so madeline could dash into the entity, but that is not true. Nothing was moved to make them collide. That entity was triggered by...The Force.)
