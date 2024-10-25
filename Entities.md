@@ -132,7 +132,7 @@ Even harder to handle than bumper and seeker. For some reason, I decide to relea
 
 Sync Dream Dash Inventory and a flag. Whenever one of them changes, the other will also change.
 
-#Flagged Dream Block Container
+# Flagged Dream Block Container
 
 Activate and deactivate Dream Block by flag.
 
