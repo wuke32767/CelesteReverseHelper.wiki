@@ -121,3 +121,19 @@ A safer version of Fire/Ice Block. It doesn't kill madeline if it's the first fr
 Enable another trigger. Similar to flag system.
 
 Designed to replace flags only used in one room.
+
+# Bumper Seeker
+
+Seeker, but can't kill you.
+
+Even harder to handle than bumper and seeker. For some reason, I decide to release it.
+
+# Dream Dash To And From Flag
+
+Sync Dream Dash Inventory and a flag. Whenever one of them changes, the other will also change.
+
+#Flagged Dream Block Container
+
+Activate and deactivate Dream Block by flag.
+
+These Dream Block will no longer get affected by Dream Dash Inventory.
