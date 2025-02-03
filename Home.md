@@ -6,7 +6,7 @@ Entities and attributes that don't show in Loenn are not completed, do not use t
 
 If you encountered any undocumented behavior (especially incorrect in most cases), do not rely on them before telling me. or i might fix them.
 
-alright
+alright， i would always leave a legacy option.
 
 # 欢迎来到Reverse Helper wiki!
 
