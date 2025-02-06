@@ -1,4 +1,4 @@
-[chs available](https://github.com/wuke32767/CelesteReverseHelper/wiki/%E5%AE%9E%E4%BD%93)
+[中文](https://github.com/wuke32767/CelesteReverseHelper/wiki/%E5%AE%9E%E4%BD%93)
 # Forcey Holdables
 
 Forcey Holdables is a container which can change how many speed player gain when it is thrown. 
